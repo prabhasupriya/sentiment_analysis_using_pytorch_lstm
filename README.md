@@ -11,7 +11,7 @@ To build a recurrent neural network using PyTorch to classify the sentiment of m
 
 **Training Set (70%):** 35,000 reviews (Used to train the model weights).
 
-**Validation Set (15%):**7,500 reviews (Used for hyperparameter tuning and model checkpointing).
+**Validation Set (15%):** 7,500 reviews (Used for hyperparameter tuning and model checkpointing).
 
 **Test Set (15%):** 7,500 reviews (Held out for final evaluation to determine real-world performance).
 
@@ -55,4 +55,5 @@ The **models/** directory contains the saved state dictionaries for each stage o
 - **Accuracy:** 0.85
 - **F1-Score:** 0.86 (Positive) / 0.85 (Negative)
 
-https://youtu.be/8SmpqFAYov4
+
+**[Click here to watch the Project Video](https://youtu.be/8SmpqFAYov4)**
